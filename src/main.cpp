@@ -14,7 +14,8 @@ void loop() {
         myServo.write(i);
         delay(500);
     }
-    for (int i=180;i>=0;i-=10){
+    for (int i=180;i>=0;i-=10)
+        {
         myServo.write(i);
         delay(500);
     }
